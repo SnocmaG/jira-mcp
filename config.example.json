@@ -1,0 +1,24 @@
+{
+  "jira": {
+    "baseUrl": "https://your-tenant.atlassian.net",
+    "email": "you@example.com",
+    "apiToken": "REPLACE_WITH_YOUR_ATLASSIAN_API_TOKEN"
+  },
+  "guardrails": {
+    "readOnly": false,
+    "allowDestructive": true,
+    "confirmDestructive": true,
+    "allowedProjects": [],
+    "blockedProjects": [],
+    "maxBulkEdit": 50,
+    "maxBulkDelete": 25
+  },
+  "cache": {
+    "defaultTtlMs": 900000,
+    "warmupOnStart": true
+  },
+  "audit": {
+    "enabled": true,
+    "filePath": "~/.jira-mcp/audit.jsonl"
+  }
+}
